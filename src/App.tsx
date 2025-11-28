@@ -12,6 +12,7 @@ import BeatBars from "./components/BeatBars";
 import TimeSignatureSelector from "./components/TimeSignatureSelector";
 import BeatSubdivisions from "./components/BeatSubdivisions";
 import SubdivisionSelector from "./components/SubdivisionSelector";
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const {
@@ -96,6 +97,7 @@ export default function App() {
 
         <BpmSlider bpm={bpm} onChange={setBpm} />
       </div>
+        <Analytics />
     </div>
   );
 }
